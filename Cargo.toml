@@ -1,0 +1,24 @@
+
+[package]
+name = "nexcore-signal-theory"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Universal Theory of Signals — domain-agnostic signal detection foundations"
+authors = ["Matthew Campion, PharmD <matthew@nexvigilant.com>"]
+license = "LicenseRef-NexVigilant-Proprietary"
+repository = "https://github.com/nexvigilant/nexcore"
+keywords = ["signal-detection", "boundary", "formal-verification", "theory"]
+categories = ["science", "no-std"]
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+nexcore-lex-primitiva = { workspace = true }
+nexcore-signal-types = { workspace = true }
+
+[features]
+default = ["std"]
+std = []
+
+[lints]
+workspace = true
